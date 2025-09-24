@@ -58,6 +58,3 @@ Your code has **three main layers**:
 * Code → 3 layers (structure, style, logic)
 * Dataset → User-entered tasks (dynamic, no external file)
 
----
-
-Would you like me to also **write this in a formal "Project Report" style (Objective, Tools, Methodology, Result, Conclusion)** so you can directly use it in an assignment?
